@@ -1,1 +1,0 @@
-[カラーテーマ](https://colorhunt.co/palette/9140)
