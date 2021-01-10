@@ -15,3 +15,6 @@
 1. 登録画面
 1. タグ編集画面
 1. 設定画面
+
+# DB設計
+[CookDiaryDB設計](https://docs.google.com/spreadsheets/d/1jausdsTstMD2rw66_DSnQUtgdF49SOpWU24PByFA6pc/edit#gid=0)
